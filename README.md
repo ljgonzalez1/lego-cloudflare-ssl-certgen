@@ -15,7 +15,12 @@
 
 ---
 
-## NOTE: This project is still in the early stages of development.
+## NOTE 1: Sorry for this. Please read.
+- Not very formal. I know.
+- Stuck in development + "life". Sorry. Can't commit and push right now.
+- Refer to version [5.2.4](https://github.com/ljgonzalez1/lego-cloudflare-ssl-certgen/tree/v5.2.4) for a known functional iteration.
+
+## NOTE 2: This project is still in the early stages of development.
 
 - **Issues are more than welcome.**
 - **Pull requests do not serve a practical purpose at this stage.**
