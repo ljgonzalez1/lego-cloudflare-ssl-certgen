@@ -7,3 +7,4 @@ certgen.env
 /domains.yaml
 *.zip
 cloudflare_api_token
+.idea
